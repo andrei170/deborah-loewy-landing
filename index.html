@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deborah Loewy. Trade Crypto With A System, Not A Guess</title>
+<meta name="description" content="9 years. Three bear markets. Still profitable. Learn the exact trading framework Deborah Loewy uses to manage risk and grow capital in any market cycle.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+--bg:#060a08;--bg-2:#0a120c;--surface:#0f1a13;--line:rgba(34,197,94,.12);
+--text:#f0f5f1;--muted:#8a9e90;--accent:#22c55e;--accent-2:#4ade80;--gold:#d4a84b;--gold-2:#e2b96a;
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;line-height:1.6;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;background-image:linear-gradient(rgba(34,197,94,.015) 1px,transparent 1px),linear-gradient(90deg,rgba(34,197,94,.015) 1px,transparent 1px);background-size:48px 48px;pointer-events:none;z-index:0}
+body::after{content:'';position:fixed;top:-30%;left:50%;transform:translateX(-50%);width:80%;height:70%;background:radial-gradient(circle,rgba(34,197,94,.06) 0%,transparent 60%);pointer-events:none;z-index:0}
+.container{max-width:1180px;margin:0 auto;padding:0 24px;position:relative;z-index:1}
+nav{padding:28px 0;border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(6,10,8,.94);backdrop-filter:blur(14px);z-index:100}
+.nav-inner{display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:800;font-size:20px;letter-spacing:-.02em}
+.logo span{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.nav-cta{padding:10px 22px;background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:#060a08;border-radius:8px;text-decoration:none;font-weight:700;font-size:14px}
+section{padding:100px 0;position:relative}
+.eyebrow{display:inline-block;padding:6px 14px;background:rgba(34,197,94,.08);border:1px solid rgba(34,197,94,.25);border-radius:20px;font-size:12px;font-weight:600;color:var(--accent-2);letter-spacing:.15em;text-transform:uppercase;margin-bottom:24px}
+h1{font-size:clamp(40px,5.5vw,72px);font-weight:800;line-height:1.05;letter-spacing:-.03em;margin-bottom:24px}
+h1 em{font-style:normal;background:linear-gradient(135deg,var(--accent) 0%,var(--gold) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+h2{font-size:clamp(30px,4vw,48px);font-weight:700;line-height:1.15;letter-spacing:-.02em;margin-bottom:20px}
+h3{font-size:22px;font-weight:600;margin-bottom:14px}
+p{color:var(--muted);font-size:17px;max-width:680px}
+.hero{padding-top:80px;text-align:center}
+.hero p{font-size:20px;margin:0 auto 40px;max-width:720px}
+.cta-primary{display:inline-block;padding:18px 38px;background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:#060a08;text-decoration:none;border-radius:12px;font-weight:700;font-size:16px;box-shadow:0 10px 40px rgba(34,197,94,.25);transition:.2s}
+.cta-primary:hover{transform:translateY(-2px)}
+.vsl-box{max-width:900px;margin:60px auto;aspect-ratio:16/9;background:linear-gradient(135deg,var(--surface) 0%,var(--bg-2) 100%);border:1px solid var(--line);border-radius:16px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.vsl-box::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at center,rgba(34,197,94,.06) 0%,transparent 60%)}
+.chart-bg{position:absolute;inset:0;opacity:.06}
+.chart-bg svg{width:100%;height:100%}
+.play-btn{width:88px;height:88px;border-radius:50%;background:rgba(34,197,94,.12);border:2px solid var(--accent);display:flex;align-items:center;justify-content:center;z-index:1}
+.play-btn svg{width:32px;height:32px;fill:var(--accent-2);margin-left:4px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;margin:80px 0 0;padding:40px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat-num{font-size:40px;font-weight:800;background:linear-gradient(135deg,var(--accent) 0%,var(--gold) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:-.03em}
+.stat-label{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em;margin-top:6px}
+.problem-grid,.pillar-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:50px}
+.card{padding:36px;background:linear-gradient(180deg,var(--surface) 0%,var(--bg-2) 100%);border:1px solid var(--line);border-radius:16px;transition:.3s}
+.card:hover{border-color:rgba(34,197,94,.35);transform:translateY(-4px)}
+.card-num{font-size:14px;color:var(--accent-2);font-weight:700;letter-spacing:.15em;text-transform:uppercase;margin-bottom:16px}
+.card h3{color:var(--text)}
+.card p{font-size:15px}
+.divider{height:1px;background:linear-gradient(90deg,transparent 0%,var(--line) 50%,transparent 100%)}
+.proof-section{background:linear-gradient(135deg,rgba(34,197,94,.04) 0%,rgba(212,168,75,.03) 100%);border:1px solid rgba(34,197,94,.15);border-radius:24px;padding:60px;margin:60px 0}
+.proof-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:36px}
+.proof-card{background:rgba(6,10,8,.6);border:1px solid var(--line);border-radius:14px;padding:28px}
+.proof-card .proof-name{font-weight:700;font-size:15px;color:var(--accent-2);margin-bottom:8px}
+.proof-card .proof-result{font-size:14px;color:var(--gold);font-weight:600;margin-bottom:12px}
+.proof-card p{font-size:14px;line-height:1.6}
+.lead-capture{background:linear-gradient(135deg,rgba(34,197,94,.08) 0%,rgba(212,168,75,.04) 100%);border:1px solid rgba(34,197,94,.2);border-radius:24px;padding:70px 60px;text-align:center;margin:80px 0}
+.lead-capture h2{max-width:640px;margin:0 auto 20px}
+.form-row{display:flex;gap:12px;max-width:520px;margin:36px auto 0}
+.form-row input{flex:1;padding:18px 22px;background:var(--bg);border:1px solid var(--line);border-radius:12px;color:var(--text);font-size:15px;font-family:inherit}
+.form-row input:focus{outline:none;border-color:var(--accent)}
+.form-row button{padding:18px 32px;background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:#060a08;border:none;border-radius:12px;font-weight:700;font-size:15px;cursor:pointer;font-family:inherit;white-space:nowrap}
+.offer-box{background:linear-gradient(135deg,#080f0a 0%,#0f1a13 100%);border:1px solid rgba(34,197,94,.2);border-radius:24px;padding:60px;margin-top:40px}
+.offer-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:60px;align-items:center}
+.offer-price{font-size:48px;font-weight:800;background:linear-gradient(135deg,var(--accent) 0%,var(--gold) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:-.03em}
+.offer-price small{font-size:18px;color:var(--muted);font-weight:500;-webkit-text-fill-color:var(--muted)}
+.feature-list{list-style:none;margin-top:24px}
+.feature-list li{padding:12px 0;color:var(--text);display:flex;align-items:flex-start;gap:12px;font-size:15px}
+.feature-list li::before{content:'\2713';color:var(--accent-2);font-weight:700;flex-shrink:0}
+.bio{display:grid;grid-template-columns:1fr 1.5fr;gap:60px;align-items:center}
+.bio-img{aspect-ratio:4/5;background:linear-gradient(135deg,var(--surface) 0%,var(--bg-2) 100%);border:1px solid var(--line);border-radius:20px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:14px}
+.faq-item{border-bottom:1px solid var(--line);padding:24px 0;cursor:pointer}
+.faq-q{display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:18px;color:var(--text)}
+.faq-plus{width:24px;height:24px;position:relative;flex-shrink:0}
+.faq-plus::before,.faq-plus::after{content:'';position:absolute;background:var(--accent-2);top:50%;left:50%;transition:.3s}
+.faq-plus::before{width:14px;height:2px;transform:translate(-50%,-50%)}
+.faq-plus::after{width:2px;height:14px;transform:translate(-50%,-50%)}
+.faq-item.open .faq-plus::after{transform:translate(-50%,-50%) rotate(90deg);opacity:0}
+.faq-a{max-height:0;overflow:hidden;transition:.3s}
+.faq-item.open .faq-a{max-height:300px;padding-top:14px}
+.footer{padding:60px 0;border-top:1px solid var(--line);text-align:center}
+.footer p{margin:0 auto;font-size:14px}
+@media(max-width:768px){
+.problem-grid,.pillar-grid,.stats,.proof-grid{grid-template-columns:1fr}
+.offer-grid,.bio{grid-template-columns:1fr}
+.lead-capture,.offer-box,.proof-section{padding:40px 24px}
+.form-row{flex-direction:column}
+section{padding:70px 0}
+.stats{gap:20px}
+}
+.reveal{opacity:0;transform:translateY(30px);transition:.8s}
+.reveal.in{opacity:1;transform:translateY(0)}
+</style>
+</head>
+<body>
+<nav>
+<div class="container nav-inner">
+<div class="logo">TRADES WITH <span>DEBORAH</span></div>
+<a href="#apply" class="nav-cta">Apply Now</a>
+</div>
+</nav>
+
+<section class="hero">
+<div class="container">
+<div class="eyebrow reveal">CRYPTO TRADING MENTORSHIP</div>
+<h1 class="reveal">Trade Crypto With A System.<br>Not A <em>Guess.</em></h1>
+<p class="reveal">9 years of trading. Three bear markets survived. A risk management framework that protects your capital first and grows it second. This is how professional traders operate.</p>
+<div class="vsl-box reveal">
+<div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+</div>
+<a href="#apply" class="cta-primary reveal">Apply For Mentorship</a>
+<div class="stats reveal">
+<div><div class="stat-num">9</div><div class="stat-label">Years Trading</div></div>
+<div><div class="stat-num">3</div><div class="stat-label">Bear Markets Survived</div></div>
+<div><div class="stat-num">34K+</div><div class="stat-label">Community</div></div>
+<div><div class="stat-num">1%</div><div class="stat-label">Max Risk Per Trade</div></div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container">
+<div class="eyebrow reveal">THE PROBLEM</div>
+<h2 class="reveal">90% Of Crypto Traders<br>Lose Money In Year One</h2>
+<p class="reveal" style="font-size:18px">It is almost never the market's fault. It is three mistakes that are entirely avoidable.</p>
+<div class="problem-grid">
+<div class="card reveal"><div class="card-num">MISTAKE 01</div><h3>No Risk Management</h3><p>They risk 10-20% per trade because they are chasing big wins. Five bad trades later, the account is gone. Professionals risk 1% and stay in the game.</p></div>
+<div class="card reveal"><div class="card-num">MISTAKE 02</div><h3>Signal Dependency</h3><p>Following someone else's trades without understanding why. When the signals stop, they cannot trade independently. That is not education. That is a subscription to someone else's decisions.</p></div>
+<div class="card reveal"><div class="card-num">MISTAKE 03</div><h3>No Cycle Awareness</h3><p>They buy in the euphoria phase and sell in the fear phase. Every time. Because nobody taught them how to read where the market is in the four-year cycle.</p></div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container">
+<div class="eyebrow reveal">THE FRAMEWORK</div>
+<h2 class="reveal">A Trading System Built<br>Over 9 Years And 3 Cycles</h2>
+<div class="pillar-grid">
+<div class="card reveal"><div class="card-num">PILLAR 1</div><h3>Risk First</h3><p>Position sizing, stop losses, the 1% rule. Before you look at a single chart, you learn how to protect your capital. This is the foundation everything else builds on.</p></div>
+<div class="card reveal"><div class="card-num">PILLAR 2</div><h3>Volume Truth</h3><p>Price can lie. Volume cannot. Learn to read the one indicator that tells you whether institutions are buying, selling, or standing aside. This filters out 80% of bad trades.</p></div>
+<div class="card reveal"><div class="card-num">PILLAR 3</div><h3>Cycle Positioning</h3><p>Know where you are in the four-year crypto cycle and adjust your strategy accordingly. Bull market entries, bear market protection, accumulation phases. One framework for every condition.</p></div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container">
+<div class="proof-section reveal">
+<div class="eyebrow">STUDENT RESULTS</div>
+<h2 style="margin-bottom:8px">Real Traders. Real Systems. Real Growth.</h2>
+<p style="margin-bottom:0">Results from mentees who followed the framework with discipline.</p>
+<div class="proof-grid">
+<div class="proof-card">
+<div class="proof-name">Sarah K.</div>
+<div class="proof-result">$2,000 to $18,200 in 8 months</div>
+<p>Paper traded for a full month before going live. Used the 1% rule on every trade. Never sized up. Patience and the framework did the rest.</p>
+</div>
+<div class="proof-card">
+<div class="proof-name">Marcus D.</div>
+<div class="proof-result">First profitable quarter after 2 years of losses</div>
+<p>Had been trading solo for two years with no system. Within 90 days of mentorship, his first positive quarter. The change was risk management, not better picks.</p>
+</div>
+<div class="proof-card">
+<div class="proof-name">Priya A.</div>
+<div class="proof-result">Survived the 2022 crash with capital intact</div>
+<p>Joined before the bear market. Moved to stablecoins based on the cycle framework. While others lost 70-80%, she preserved her capital and accumulated at the bottom.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container">
+<div class="lead-capture reveal">
+<div class="eyebrow">FREE TRAINING</div>
+<h2>The 3 Chart Patterns That Blow Up Trading Accounts</h2>
+<p style="margin:0 auto">12 minutes. No hype. I break down the three patterns responsible for most retail losses in crypto and show you how to trade around them.</p>
+<form class="form-row" onsubmit="event.preventDefault();alert('Check your inbox. Training sent.')">
+<input type="email" placeholder="Enter your email" required>
+<button type="submit">Get Free Training</button>
+</form>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section id="apply">
+<div class="container">
+<div class="eyebrow reveal">THE MENTORSHIP</div>
+<h2 class="reveal">Trade With Deborah</h2>
+<div class="offer-box reveal">
+<div class="offer-grid">
+<div>
+<div class="offer-price">Application<small>&nbsp;only. Limited seats.</small></div>
+<p style="margin-top:16px">I work with a small number of traders at a time so I can give genuine attention to each one. The mentorship is not a course you watch alone. It is a structured system with live guidance, accountability, and direct access to me. Investment details are discussed on the qualification call. Flexible structures are available for serious applicants.</p>
+<ul class="feature-list">
+<li>6-module core curriculum (Market Structure through Psychology)</li>
+<li>40+ video lessons with lifetime access</li>
+<li>Weekly live trading sessions (real trades, real-time decisions)</li>
+<li>Private community for trade discussion and accountability</li>
+<li>Daily watchlist and trade setups from Deborah</li>
+<li>1-on-1 mentorship option with bi-weekly calls</li>
+<li>Portfolio review and personalized strategy</li>
+</ul>
+</div>
+<div>
+<div style="background:rgba(34,197,94,.06);border:1px solid rgba(34,197,94,.15);border-radius:16px;padding:32px;text-align:center">
+<div class="eyebrow">PROOF</div>
+<h3 style="margin-bottom:12px">Sarah. $2K to $18K. 8 Months.</h3>
+<p style="margin:0 auto 24px">Zero experience to consistent profitability. Paper traded first. 1% risk rule on every position. The framework works for disciplined traders.</p>
+<a href="#apply" class="cta-primary" style="width:100%">Apply Now</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container">
+<div class="bio">
+<div class="bio-img reveal">[Deborah's photo]</div>
+<div class="reveal">
+<div class="eyebrow">ABOUT DEBORAH</div>
+<h2>9 Years In The Market.<br>Still Here. Still Profitable.</h2>
+<p style="font-size:17px;margin-top:20px">I started trading crypto in 2017. I survived the 2018 crash, built through the 2020-2021 cycle, and navigated the 2022 bear market without blowing up a single account.</p>
+<p style="margin-top:16px">Most crypto educators started in the last bull run. They have never seen a real crash. I have seen three. That experience is what I teach: not just how to find winners, but how to protect yourself when the market turns against you. Because it will.</p>
+</div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container" style="max-width:820px">
+<div class="eyebrow reveal">FAQ</div>
+<h2 class="reveal">Common Questions</h2>
+<div style="margin-top:40px">
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>Do I need trading experience to join?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>No. The curriculum starts from market structure fundamentals and builds up. Complete beginners and intermediate traders both benefit. If you are already trading, the risk management and volume frameworks will sharpen your edge immediately.</p></div>
+</div>
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>How much capital do I need to start trading?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>You can start paper trading with zero capital to learn the system. For live trading, most students begin with $1,000-$5,000. The 1% risk rule scales to any account size.</p></div>
+</div>
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>Is this a signals group?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>No. I share my daily watchlist and setups, but the goal is to teach you to read charts independently. Signals create dependency. A framework creates a trader who never needs signals again.</p></div>
+</div>
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>How long before I see results?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>Most students complete the core curriculum in 4-6 weeks. First profitable month typically comes within 2-4 months for disciplined students. This is a skill that compounds over years, not a shortcut to fast money.</p></div>
+</div>
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>What makes this different from other crypto courses?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>Nine years of live trading experience through three full market cycles. Most courses are taught by people who learned in one bull run. I teach a system that works in bull markets, bear markets, and sideways markets because I have traded through all three. Repeatedly.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="text-align:center">
+<div class="container">
+<h2 class="reveal">Your Trading, Built On A System</h2>
+<p class="reveal" style="margin:20px auto 40px">Applications are reviewed within 48 hours. If it is a fit, we schedule a call.</p>
+<a href="#apply" class="cta-primary reveal">Apply For Mentorship</a>
+</div>
+</section>
+
+<footer class="footer">
+<div class="container">
+<p>&copy; 2026 Deborah Loewy. All rights reserved.</p>
+</div>
+</footer>
+
+<script>
+const obs=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.1});
+document.querySelectorAll('.reveal').forEach(e=>obs.observe(e));
+</script>
+</body>
+</html>
